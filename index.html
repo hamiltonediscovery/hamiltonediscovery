@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>William F. Hamilton — Special Master Services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F4EC;
+    --ink:#12182B;
+    --ink-soft:#39415A;
+    --rule:#DAD4C2;
+    --oxblood:#7A2331;
+    --brass:#96762F;
+    --muted:#6B6558;
+    --paper-line:#E7E2D2;
+    --max:1120px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Source Serif 4', Georgia, serif;
+    font-size:17px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{
+    font-family:'Fraunces', Georgia, serif;
+    font-weight:600;
+    margin:0;
+    color:var(--ink);
+  }
+  a{color:inherit;}
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--brass);
+  }
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 32px;}
+  @media (max-width:640px){ .wrap{padding:0 20px;} }
+
+  /* NAV */
+  header.nav{
+    position:sticky; top:0; z-index:50;
+    background:rgba(18,24,43,0.94);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid rgba(255,255,255,0.08);
+  }
+  .nav-inner{
+    max-width:var(--max); margin:0 auto; padding:14px 32px;
+    display:flex; align-items:center; justify-content:space-between;
+    gap:20px;
+  }
+  @media (max-width:640px){ .nav-inner{padding:14px 20px;} }
+  .brand{display:flex; align-items:center; gap:12px; text-decoration:none;}
+  .seal{width:34px; height:34px; flex:none;}
+  .brand-text{
+    font-family:'Fraunces', serif; font-weight:600; font-size:16px;
+    color:#F7F4EC; letter-spacing:.01em;
+  }
+  .brand-text small{
+    display:block; font-family:'IBM Plex Mono', monospace; font-weight:400;
+    font-size:10px; letter-spacing:.12em; color:#B9AF8F; text-transform:uppercase;
+    margin-top:2px;
+  }
+  nav.links{display:flex; gap:26px; font-family:'IBM Plex Mono', monospace; font-size:12px; letter-spacing:.06em;}
+  nav.links a{
+    color:#D8D3C4; text-decoration:none; text-transform:uppercase;
+    padding-bottom:3px; border-bottom:1px solid transparent;
+    transition:color .15s ease, border-color .15s ease;
+  }
+  nav.links a:hover, nav.links a:focus-visible{ color:#F7F4EC; border-color:var(--brass); }
+  @media (max-width:760px){ nav.links{display:none;} }
+
+  /* HERO */
+  .hero{
+    background:var(--ink);
+    color:var(--paper);
+    padding:88px 0 56px;
+    border-bottom:6px solid var(--oxblood);
+  }
+  .hero .eyebrow{color:#C9A24B;}
+  .hero h1{
+    color:#FBF9F2;
+    font-size:clamp(34px, 5.4vw, 58px);
+    line-height:1.05;
+    margin:16px 0 6px;
+    letter-spacing:-.01em;
+  }
+  .hero .role{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px; letter-spacing:.05em; color:#B9AF8F; margin-bottom:26px;
+  }
+  .hero .lede{
+    max-width:640px; font-size:19px; color:#E4DFCF; line-height:1.65;
+    font-style:italic; font-family:'Fraunces', serif; font-weight:500;
+  }
+  .hero .cta-row{ display:flex; gap:14px; margin-top:32px; flex-wrap:wrap; }
+  .btn{
+    font-family:'IBM Plex Mono', monospace; font-size:12.5px; letter-spacing:.05em;
+    text-transform:uppercase; text-decoration:none; padding:13px 22px;
+    border-radius:2px; display:inline-block; transition:transform .15s ease, background .15s ease;
+  }
+  .btn-primary{ background:var(--oxblood); color:#FBF9F2; }
+  .btn-primary:hover{ background:#8E2A3A; transform:translateY(-1px); }
+  .btn-ghost{ border:1px solid #514A38; color:#E4DFCF; }
+  .btn-ghost:hover{ border-color:var(--brass); color:#F7F4EC; }
+
+  .citation-strip{
+    margin-top:44px; padding-top:22px; border-top:1px solid rgba(255,255,255,0.12);
+    display:flex; flex-wrap:wrap; gap:10px 28px;
+    font-family:'IBM Plex Mono', monospace; font-size:11.5px; letter-spacing:.04em; color:#9C9478;
+    text-transform:uppercase;
+  }
+  .citation-strip span{white-space:nowrap;}
+
+  /* SECTIONS */
+  section{ padding:76px 0; }
+  section.alt{ background:#F1ECDE; }
+  .section-head{ margin-bottom:40px; max-width:680px; }
+  .section-head h2{
+    font-size:clamp(26px,3.4vw,34px); margin-top:10px; line-height:1.15;
+  }
+  .rule{ height:1px; background:var(--rule); border:none; margin:0; }
+
+  .reveal{ opacity:0; transform:translateY(14px); transition:opacity .6s ease, transform .6s ease; }
+  .reveal.in{ opacity:1; transform:none; }
+  @media (prefers-reduced-motion:reduce){ .reveal{ opacity:1; transform:none; transition:none; } }
+
+  /* ABOUT */
+  .about-grid{ display:grid; grid-template-columns:220px 1fr; gap:48px; align-items:start; }
+  @media (max-width:760px){ .about-grid{grid-template-columns:1fr;} }
+  .monogram{
+    width:150px; height:150px; border-radius:50%;
+    border:1.5px solid var(--brass);
+    display:flex; align-items:center; justify-content:center;
+    font-family:'Fraunces', serif; font-weight:600; font-size:44px; color:var(--ink);
+    background:#FBF9F0;
+  }
+  .about-text p{ margin:0 0 16px; color:var(--ink-soft); font-size:17.5px; }
+  .about-text p:last-child{margin-bottom:0;}
+  .about-text strong{ color:var(--ink); }
+
+  /* PRACTICE AREAS */
+  .cards{ display:grid; grid-template-columns:repeat(2, 1fr); gap:22px; max-width:820px; }
+  @media (max-width:900px){ .cards{grid-template-columns:repeat(2,1fr);} }
+  @media (max-width:600px){ .cards{grid-template-columns:1fr;} }
+  .card{
+    background:var(--paper); border:1px solid var(--rule); padding:26px 24px;
+    display:flex; flex-direction:column; gap:12px;
+  }
+  section.alt .card{ background:#FBF9F0; }
+  .card .num{ font-family:'IBM Plex Mono', monospace; font-size:12px; color:var(--brass); }
+  .card h3{ font-size:19px; line-height:1.3; }
+  .card p{ margin:0; color:var(--ink-soft); font-size:15.5px; }
+
+  /* EXPERIENCE / DOCKET */
+  .docket-group{ margin-bottom:40px; }
+  .docket-group:last-child{margin-bottom:0;}
+  .docket-title{
+    font-family:'IBM Plex Mono', monospace; font-size:12px; letter-spacing:.1em;
+    text-transform:uppercase; color:var(--brass); margin-bottom:16px;
+    padding-bottom:8px; border-bottom:1px solid var(--rule);
+  }
+  .docket-entry{
+    display:grid; grid-template-columns:150px 1fr; gap:20px; padding:14px 0;
+    border-bottom:1px solid var(--paper-line);
+  }
+  .docket-entry:last-child{ border-bottom:none; }
+  @media (max-width:600px){ .docket-entry{grid-template-columns:1fr; gap:4px;} }
+  .docket-date{ font-family:'IBM Plex Mono', monospace; font-size:12.5px; color:var(--muted); padding-top:2px; }
+  .docket-body h4{ margin:0 0 4px; font-family:'Fraunces', serif; font-weight:600; font-size:17px; }
+  .docket-body p{ margin:0; color:var(--ink-soft); font-size:15.5px; }
+
+  /* MATTERS */
+  .matters{ display:flex; flex-direction:column; gap:10px; }
+  .matter{
+    font-family:'IBM Plex Mono', monospace; font-size:13.5px; color:var(--ink-soft);
+    padding:10px 14px; border-left:2px solid var(--oxblood); background:#FBF9F0;
+  }
+  .matters-note{ margin-top:14px; font-size:14px; color:var(--muted); font-style:italic; font-family:'Source Serif 4', serif; }
+
+  /* RECOGNITION */
+  .badges{ display:flex; flex-wrap:wrap; gap:10px; margin-bottom:44px; }
+  .badge{
+    font-family:'IBM Plex Mono', monospace; font-size:11.5px; letter-spacing:.04em;
+    text-transform:uppercase; border:1px solid var(--rule); padding:8px 14px; color:var(--ink-soft);
+  }
+  .pub-cols{ display:grid; grid-template-columns:repeat(3,1fr); gap:36px; }
+  @media (max-width:760px){ .pub-cols{grid-template-columns:1fr;} }
+  .pub-col h3{ font-size:15px; font-family:'IBM Plex Mono', monospace; text-transform:uppercase; letter-spacing:.08em; color:var(--brass); font-weight:500; margin-bottom:14px; }
+  .pub-col ul{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:14px; }
+  .pub-col li{ font-size:15px; color:var(--ink-soft); line-height:1.5; }
+  .pub-col li em{ font-style:italic; color:var(--ink); }
+
+  /* EDUCATION */
+  .edu-row{ display:flex; flex-wrap:wrap; gap:0; border-top:1px solid var(--rule); }
+  .edu-item{
+    flex:1 1 240px; padding:22px 24px; border-bottom:1px solid var(--rule); border-right:1px solid var(--rule);
+  }
+  .edu-item:last-child{ border-right:none; }
+  .edu-item .deg{ font-family:'Fraunces', serif; font-weight:600; font-size:17px; }
+  .edu-item .school{ color:var(--ink-soft); font-size:14.5px; margin-top:4px; }
+  .edu-item .yr{ font-family:'IBM Plex Mono', monospace; font-size:12px; color:var(--muted); margin-top:6px; }
+
+  /* CONTACT */
+  .contact{ background:var(--ink); color:var(--paper); }
+  .contact .section-head h2{ color:#FBF9F2; }
+  .contact .section-head .eyebrow{ color:#C9A24B; }
+  .contact-grid{ display:grid; grid-template-columns:1.1fr .9fr; gap:48px; align-items:start; }
+  @media (max-width:760px){ .contact-grid{grid-template-columns:1fr;} }
+  .contact p.lede{ color:#D8D3C4; font-size:17px; max-width:480px; }
+  .contact-card{
+    border:1px solid rgba(255,255,255,0.15); padding:30px; background:rgba(255,255,255,0.03);
+  }
+  .contact-line{ display:flex; flex-direction:column; gap:4px; margin-bottom:20px; }
+  .contact-line:last-child{ margin-bottom:0; }
+  .contact-line .label{ font-family:'IBM Plex Mono', monospace; font-size:11px; text-transform:uppercase; letter-spacing:.1em; color:#9C9478; }
+  .contact-line a, .contact-line span.val{ font-family:'Fraunces', serif; font-size:19px; color:#FBF9F2; text-decoration:none; }
+  .contact-line a:hover{ color:#C9A24B; }
+
+  footer{
+    background:var(--ink); color:#8B8368; text-align:center; padding:26px 0 34px;
+    font-family:'IBM Plex Mono', monospace; font-size:11.5px; letter-spacing:.04em;
+    border-top:1px solid rgba(255,255,255,0.08);
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">
+      <svg class="seal" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="18.5" stroke="#96762F" stroke-width="1.2"/>
+        <circle cx="20" cy="20" r="14.5" stroke="#96762F" stroke-width="0.6"/>
+        <text x="20" y="26" text-anchor="middle" font-family="Fraunces, serif" font-size="15" fill="#F7F4EC" font-weight="600">WH</text>
+      </svg>
+      <span class="brand-text">William F. Hamilton<small>Special Master Services</small></span>
+    </a>
+    <nav class="links">
+      <a href="#about">About</a>
+      <a href="#practice">Practice Areas</a>
+      <a href="#experience">Experience</a>
+      <a href="#recognition">Publications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Electronic Discovery Special Master</div>
+      <h1>William F. Hamilton</h1>
+      <div class="role">Master Legal Skills Professor, University of Florida Levin College of Law · Former E-Discovery Partner</div>
+      <p class="lede">Serving as special master and discovery referee for electronic discovery disputes in Florida state courts — thirty-five years of litigation practice and academic leadership in e-discovery, brought to bear where digital evidence drives the case.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#contact">Inquire About an Appointment</a>
+        <a class="btn btn-ghost" href="#experience">Review Experience</a>
+      </div>
+      <div class="citation-strip">
+        <span>Florida Bar · 1983</span>
+        <span>U.S. Supreme Court</span>
+        <span>11th &amp; D.C. Circuits</span>
+        <span>N.D. / M.D. / S.D. Fla.</span>
+        <span>100+ WIPO Decisions</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="about-grid reveal">
+        <div class="monogram">WH</div>
+        <div class="about-text">
+          <div class="eyebrow" style="margin-bottom:14px;">About</div>
+          <p><strong>William F. Hamilton</strong> is an experienced legal educator, arbitrator, and former law firm partner with extensive experience in complex litigation, electronic discovery, and judicial administration. Over thirty-five years of litigation practice, academic leadership, and alternative dispute resolution inform every appointment he accepts — including more than 100 published decisions rendered as a domain name dispute neutral for the World Intellectual Property Organization.</p>
+          <p>He is a recognized thought leader in e-discovery and legal technology: co-author of the LexisNexis Practice Guide <em>Florida E-Discovery and Evidence</em>, General Editor of the LexisNexis Practice Guide <em>Florida Contract Litigation</em>, and co-author of <em>A Student E-Discovery Primer</em>. He currently serves as Master Legal Skills Professor and Executive Director of the E-Discovery Project at the University of Florida Levin College of Law, where he has taught for over a decade.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="practice">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Areas of Focus</div>
+        <h2>Electronic discovery &amp; discovery special master service in Florida state courts</h2>
+        <p style="margin-top:14px; color:var(--ink-soft); font-size:16px;">Under Florida procedure, special master appointments require agreement of the parties, who share the cost of the neutral's service — with appointment limited to a defined portion of the case, typically electronic discovery and ESI disputes.</p>
+      </div>
+      <div class="cards reveal">
+        <div class="card">
+          <div class="num">§ 01</div>
+          <h3>Electronic Discovery &amp; ESI Disputes</h3>
+          <p>Protocol design, proportionality and cost-shifting analysis, and oversight of forensic review in matters where digital evidence drives the case.</p>
+        </div>
+        <div class="card">
+          <div class="num">§ 02</div>
+          <h3>Discovery Referee Appointments</h3>
+          <p>Appointed by the court, with the parties' agreement, to manage discovery within a defined portion of the case — resolving ESI and discovery disputes so the court and counsel can stay focused on the merits.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Experience</div>
+        <h2>Judicial, academic, and practice background</h2>
+      </div>
+
+      <div class="reveal">
+        <div class="docket-group">
+          <div class="docket-title">Judicial &amp; ADR Experience</div>
+          <div class="docket-entry">
+            <div class="docket-date">2007 – Present</div>
+            <div class="docket-body">
+              <h4>Domain Name Dispute Neutral, World Intellectual Property Organization</h4>
+              <p>Over 100 published decisions in international domain name disputes; expert in applying procedural fairness and substantive IP law.</p>
+            </div>
+          </div>
+          <div class="docket-entry">
+            <div class="docket-date">By Appointment</div>
+            <div class="docket-body">
+              <h4>Special Master Appointments</h4>
+              <p>Served by judicial appointment in complex litigation matters. Details available upon request.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="docket-group">
+          <div class="docket-title">Legal Practice</div>
+          <div class="docket-entry">
+            <div class="docket-date">2010 – 2015</div>
+            <div class="docket-body">
+              <h4>Electronic Discovery Partner, Quarles &amp; Brady LLP</h4>
+            </div>
+          </div>
+          <div class="docket-entry">
+            <div class="docket-date">1990 – 2010</div>
+            <div class="docket-body">
+              <h4>Partner, Holland &amp; Knight LLP</h4>
+              <p>Litigated and managed large-scale complex business, regulatory, and IP disputes. Repeatedly recognized by Chambers USA, Best Lawyers in America, and Florida Super Lawyers.</p>
+            </div>
+          </div>
+          <div class="docket-entry">
+            <div class="docket-date">1983 – 1989</div>
+            <div class="docket-body">
+              <h4>Associate, Holland &amp; Knight LLP</h4>
+            </div>
+          </div>
+        </div>
+
+        <div class="docket-group">
+          <div class="docket-title">Academic Appointments</div>
+          <div class="docket-entry">
+            <div class="docket-date">2025 – Present</div>
+            <div class="docket-body"><h4>Master Legal Skills Professor, University of Florida Levin College of Law</h4></div>
+          </div>
+          <div class="docket-entry">
+            <div class="docket-date">2019 – 2025</div>
+            <div class="docket-body"><h4>Senior Legal Skills Professor, University of Florida Levin College of Law</h4></div>
+          </div>
+          <div class="docket-entry">
+            <div class="docket-date">2013 – Present</div>
+            <div class="docket-body"><h4>Executive Director, UF E-Discovery Project &amp; ICAIR</h4></div>
+          </div>
+          <div class="docket-entry">
+            <div class="docket-date">2007 – 2017</div>
+            <div class="docket-body"><h4>Adjunct / Visiting Professor, University of Florida Levin College of Law</h4></div>
+          </div>
+          <div class="docket-entry">
+            <div class="docket-date">2013 – 2017</div>
+            <div class="docket-body"><h4>Vice Chancellor, Provost &amp; Dean, Bryan University</h4></div>
+          </div>
+          <div class="docket-entry">
+            <div class="docket-date">2019</div>
+            <div class="docket-body"><h4>Visiting Professor, School of Law, Southeast University, Nanjing, China</h4></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Representative Matters</div>
+        <h2>Selected reported decisions</h2>
+      </div>
+      <div class="matters reveal">
+        <div class="matter">Zaki Kulaibee Establishment v. McFliker, 771 F.3d 1301 (11th Cir. 2014)</div>
+        <div class="matter">Davis v. Southern Bell Tel. &amp; Tel. Co., 149 F.R.D. 666 (S.D. Fla. 1993)</div>
+        <div class="matter">Ocala Breeders' Sales Co. v. Fla. Gaming Ctrs., 793 So. 2d 899 (Fla. 2001)</div>
+      </div>
+      <p class="matters-note">Extensive litigation experience with over 20 reported decisions. Full list available upon request.</p>
+    </div>
+  </section>
+
+  <section id="recognition">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Recognition &amp; Publications</div>
+        <h2>Certifications, honors, and selected writing</h2>
+      </div>
+
+      <div class="badges reveal">
+        <span class="badge">Chambers USA</span>
+        <span class="badge">Best Lawyers in America</span>
+        <span class="badge">Florida Super Lawyers</span>
+        <span class="badge">Florida Legal Elite</span>
+        <span class="badge">AV Preeminent — Martindale-Hubbell</span>
+        <span class="badge">CEDS — Founding Member</span>
+        <span class="badge">Fla. Bar Board Certified — IP Law</span>
+        <span class="badge">Fla. Bar Board Certified — Business Litigation</span>
+      </div>
+
+      <div class="pub-cols reveal">
+        <div class="pub-col">
+          <h3>Books</h3>
+          <ul>
+            <li><em>A Student E-Discovery Primer</em>, 2nd ed. (2023, Carolina Academic Press)</li>
+            <li><em>Florida E-Discovery and Evidence</em>, LexisNexis Practice Guide (2011–2023)</li>
+            <li><em>Florida Contract Litigation</em>, LexisNexis (Editor, 2011–2021)</li>
+          </ul>
+        </div>
+        <div class="pub-col">
+          <h3>Selected Chapters</h3>
+          <ul>
+            <li>"Electronic Discovery," Federal Practice Manual (2024)</li>
+            <li>"Electronic Evidence," Evidence in Florida (2021)</li>
+            <li>"E-Discovery for the Small and Medium Case," ABA</li>
+          </ul>
+        </div>
+        <div class="pub-col">
+          <h3>Journal Articles</h3>
+          <ul>
+            <li>"Surveillance Capitalism," Fla. J. of Tech. Law &amp; Policy (2021)</li>
+            <li>"Magistrate Judge Matthewman's New E-Discovery Paradigm," Fla. L. Rev. Forum (2020)</li>
+            <li>"The Recovery of Meaning in a Digital Age: E-Discovery and the Renewal of Judgment," Fla. J. of Tech. Law &amp; Policy, Vol. 30, No. 2 (2026)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="education">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Education</div>
+        <h2>Academic foundation</h2>
+      </div>
+      <div class="edu-row reveal">
+        <div class="edu-item">
+          <div class="deg">J.D., cum laude</div>
+          <div class="school">University of Florida Levin College of Law</div>
+          <div class="yr">1983</div>
+        </div>
+        <div class="edu-item">
+          <div class="deg">M.A., Philosophy</div>
+          <div class="school">Washington University in St. Louis</div>
+          <div class="yr">1974</div>
+        </div>
+        <div class="edu-item">
+          <div class="deg">B.A., cum laude, Philosophy</div>
+          <div class="school">Lehigh University</div>
+          <div class="yr">1970</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-grid reveal">
+        <div>
+          <div class="eyebrow">Contact</div>
+          <h2 style="color:#FBF9F2; font-size:clamp(26px,3.4vw,34px); margin-top:10px;">Discuss a special master appointment</h2>
+          <p class="lede">For inquiries regarding special master appointments, discovery referee service, or arbitration and mediation matters, reach out directly. A brief description of the matter and applicable jurisdiction is helpful up front.</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-line">
+            <span class="label">Email</span>
+            <a href="mailto:bill@hamiltonediscovery.com">bill@hamiltonediscovery.com</a>
+          </div>
+          <div class="contact-line">
+            <span class="label">Phone</span>
+            <a href="tel:+14809938777">480-993-8777</a>
+          </div>
+          <div class="contact-line">
+            <span class="label">Affiliation</span>
+            <span class="val" style="font-size:16px;">University of Florida Levin College of Law</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">&copy; <span id="yr"></span> William F. Hamilton. For informational purposes only — not legal advice.</div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const els = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold:0.12});
+    els.forEach(el=>io.observe(el));
+  } else {
+    els.forEach(el=>el.classList.add('in'));
+  }
+</script>
+
+</body>
+</html>
